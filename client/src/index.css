@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f2fb;
+  color: #111827;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-violet-500 focus:ring-4 focus:ring-violet-100;
+}
+
+.label {
+  @apply text-sm font-semibold text-slate-700;
+}
+
+.btn-primary {
+  @apply rounded-2xl bg-violet-700 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-violet-200 transition hover:bg-violet-800;
+}
+
+.btn-secondary {
+  @apply rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-50;
+}
+
+.panel {
+  @apply rounded-[1.8rem] bg-white shadow-sm border border-slate-100;
+}
+
+.soft-card {
+  @apply rounded-[1.5rem] bg-white shadow-sm border border-slate-100;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-bold;
+}
